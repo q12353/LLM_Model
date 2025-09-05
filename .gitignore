@@ -1,0 +1,52 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+.Python
+*.so
+.venv/
+venv/
+env/
+*.egg-info/
+dist/
+build/
+
+# 模型文件（通常很大）
+Program/models/*.gguf
+Program/models/.cache/
+
+# 数据文件（可能包含敏感信息或过大）
+Program/data/*.json
+Program/data/*.jsonl
+Appliances.jsonl/
+*.bin
+
+# 临时文件和日志
+*.tmp
+*.log
+*.out
+
+# IDE和编辑器文件
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# 系统文件
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Windows文档文件
+*.docx
+*.doc
+
+# 测试和响应文件
+Program/resp_test*.json
+Program/resp_test*.bin
+Program/req.json
+
+# PowerShell脚本（如果包含敏感信息）
+*.ps1
